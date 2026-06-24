@@ -1,0 +1,13 @@
+[
+  { "id": "TC01", "scenario": "Thêm nhân viên thành công", "fullName": "Trần Thị B", "birthDate": "1998-02-20", "address": "456 Đường X, Q1", "email": "tranb@test.com", "phoneNumber": "0901234567", "expected": "success" },
+  { "id": "TC02", "scenario": "Trạng thái không hợp lệ", "fullName": "", "birthDate": "1998-02-20", "address": "456 Đường X", "email": "tranb@test.com", "phoneNumber": "0901234567", "expected": "fail" },
+  { "id": "TC03", "scenario": "Chức vụ không hợp lệ", "fullName": "", "birthDate": "1998-02-20", "address": "456 Đường X", "email": "tranb@test.com", "phoneNumber": "0901234567", "expected": "fail" },
+  { "id": "TC04", "scenario": "Không chọn số điện thoại hợp lệ", "fullName": "Trần Thị B", "birthDate": "1998-02-20", "address": "456 Đường X", "email": "tranb@test.com", "phoneNumber": "", "expected": "fail" },
+  { "id": "TC05", "scenario": "Số điện thoại không hợp lệ", "fullName": "Trần Thị B", "birthDate": "1998-02-20", "address": "456 Đường X", "email": "tranb@test.com", "phoneNumber": "abc", "expected": "fail" },
+  { "id": "TC06", "scenario": "Không chọn phòng ban", "fullName": "", "birthDate": "1998-02-20", "address": "456 Đường X", "email": "tranb@test.com", "phoneNumber": "0901234567", "expected": "fail" },
+  { "id": "TC07", "scenario": "Phòng ban không hợp lệ", "fullName": "", "birthDate": "1998-02-20", "address": "456 Đường X", "email": "tranb@test.com", "phoneNumber": "0901234567", "expected": "fail" },
+  { "id": "TC08", "scenario": "Không nhập email", "fullName": "Trần Thị B", "birthDate": "1998-02-20", "address": "456 Đường X", "email": "", "phoneNumber": "0901234567", "expected": "fail" },
+  { "id": "TC09", "scenario": "Email không hợp lệ", "fullName": "Trần Thị B", "birthDate": "1998-02-20", "address": "456 Đường X", "email": "invalid_email", "phoneNumber": "0901234567", "expected": "fail" },
+  { "id": "TC10", "scenario": "Không nhập họ và tên", "fullName": "", "birthDate": "1998-02-20", "address": "456 Đường X", "email": "tranb@test.com", "phoneNumber": "0901234567", "expected": "fail" },
+  { "id": "TC11", "scenario": "Họ và tên không hợp lệ", "fullName": "@#$%", "birthDate": "1998-02-20", "address": "456 Đường X", "email": "tranb@test.com", "phoneNumber": "0901234567", "expected": "fail" }
+]

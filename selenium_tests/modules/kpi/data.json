@@ -1,0 +1,14 @@
+[
+  { "id": "TC01", "scenario": "Tạo đánh giá KPI thành công", "period": "Q3 2026", "feedback": "Làm việc xuất sắc", "expected": "success" },
+  { "id": "TC02", "scenario": "Không nhập tinh thần hợp tác", "period": "", "feedback": "Lỗi", "expected": "fail" },
+  { "id": "TC03", "scenario": "Không nhập thái độ làm việc", "period": "", "feedback": "Lỗi", "expected": "fail" },
+  { "id": "TC04", "scenario": "Không nhập tiến độ công việc", "period": "", "feedback": "Lỗi", "expected": "fail" },
+  { "id": "TC05", "scenario": "Không nhập chất lượng công việc", "period": "", "feedback": "Lỗi", "expected": "fail" },
+  { "id": "TC06", "scenario": "Nhận xét không hợp lệ", "period": "Q3", "feedback": "", "expected": "fail" },
+  { "id": "TC07", "scenario": "Ngày đánh giá không hợp lệ", "period": "", "feedback": "Lỗi", "expected": "fail" },
+  { "id": "TC08", "scenario": "Không chọn ngày đánh giá", "period": "", "feedback": "Lỗi", "expected": "fail" },
+  { "id": "TC09", "scenario": "Kỳ đánh giá không hợp lệ", "period": "@#$", "feedback": "Lỗi", "expected": "fail" },
+  { "id": "TC10", "scenario": "Không chọn kỳ đánh giá", "period": "", "feedback": "Lỗi", "expected": "fail" },
+  { "id": "TC11", "scenario": "Chọn nhân viên không hợp lệ", "period": "", "feedback": "Lỗi", "expected": "fail" },
+  { "id": "TC12", "scenario": "Vi phạm điều kiện nhân viên", "period": "", "feedback": "Lỗi", "expected": "fail" }
+]

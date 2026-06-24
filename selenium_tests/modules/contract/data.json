@@ -1,0 +1,11 @@
+[
+  { "id": "TC01", "scenario": "Thêm hợp đồng thành công", "contractNum": "HD-2026-FT-01", "expected": "success" },
+  { "id": "TC02", "scenario": "Không nhập số hợp đồng", "contractNum": "", "expected": "fail" },
+  { "id": "TC03", "scenario": "Không chọn nhân viên", "contractNum": "", "expected": "fail" },
+  { "id": "TC04", "scenario": "Không chọn ca làm", "contractNum": "", "expected": "fail" },
+  { "id": "TC05", "scenario": "Ngày bắt đầu hợp đồng không hợp lệ", "contractNum": "", "expected": "fail" },
+  { "id": "TC06", "scenario": "Chọn ca làm không hợp lệ", "contractNum": "", "expected": "fail" },
+  { "id": "TC07", "scenario": "Chọn nhân viên không hợp lệ", "contractNum": "", "expected": "fail" },
+  { "id": "TC08", "scenario": "Số hợp đồng không hợp lệ", "contractNum": "@#$", "expected": "fail" },
+  { "id": "TC09", "scenario": "Số hợp đồng vi phạm ràng buộc nghiệp vụ", "contractNum": "HD-2026-FT-01", "expected": "fail" }
+]

@@ -1,0 +1,17 @@
+[
+  { "id": "TC01", "scenario": "Thêm mốc quá trình làm việc thành công", "title": "Lên Trưởng Nhóm", "from_dept": "Kỹ Thuật", "to_dept": "QA", "from_pos": "Nhân viên", "to_pos": "Trưởng nhóm", "desc": "Đạt thành tích", "expected": "success" },
+  { "id": "TC02", "scenario": "Không nhập ghi chú", "title": "Lên Trưởng Nhóm", "from_dept": "Kỹ Thuật", "to_dept": "QA", "from_pos": "Nhân viên", "to_pos": "Trưởng nhóm", "desc": "", "expected": "fail" },
+  { "id": "TC03", "scenario": "Ghi chú không hợp lệ", "title": "Lên Trưởng Nhóm", "from_dept": "Kỹ Thuật", "to_dept": "QA", "from_pos": "Nhân viên", "to_pos": "Trưởng nhóm", "desc": "<script>", "expected": "fail" },
+  { "id": "TC04", "scenario": "Không chọn trạng thái", "title": "", "from_dept": "Kỹ Thuật", "to_dept": "QA", "from_pos": "Nhân viên", "to_pos": "Trưởng nhóm", "desc": "Lỗi trạng thái", "expected": "fail" },
+  { "id": "TC05", "scenario": "Trạng thái không hợp lệ", "title": "", "from_dept": "Kỹ Thuật", "to_dept": "QA", "from_pos": "Nhân viên", "to_pos": "Trưởng nhóm", "desc": "Lỗi trạng thái", "expected": "fail" },
+  { "id": "TC06", "scenario": "Không nhập ngày kết thúc", "title": "", "from_dept": "Kỹ Thuật", "to_dept": "QA", "from_pos": "Nhân viên", "to_pos": "Trưởng nhóm", "desc": "Lỗi ngày", "expected": "fail" },
+  { "id": "TC07", "scenario": "Ngày kết thúc không hợp lệ", "title": "", "from_dept": "Kỹ Thuật", "to_dept": "QA", "from_pos": "Nhân viên", "to_pos": "Trưởng nhóm", "desc": "Lỗi ngày", "expected": "fail" },
+  { "id": "TC08", "scenario": "Không nhập ngày bắt đầu", "title": "", "from_dept": "Kỹ Thuật", "to_dept": "QA", "from_pos": "Nhân viên", "to_pos": "Trưởng nhóm", "desc": "Lỗi ngày", "expected": "fail" },
+  { "id": "TC09", "scenario": "Ngày bắt đầu không hợp lệ", "title": "", "from_dept": "Kỹ Thuật", "to_dept": "QA", "from_pos": "Nhân viên", "to_pos": "Trưởng nhóm", "desc": "Lỗi ngày", "expected": "fail" },
+  { "id": "TC10", "scenario": "Không chọn phòng ban", "title": "Thăng chức", "from_dept": "", "to_dept": "QA", "from_pos": "Nhân viên", "to_pos": "Trưởng nhóm", "desc": "Lỗi", "expected": "fail" },
+  { "id": "TC11", "scenario": "Phòng ban không hợp lệ", "title": "Thăng chức", "from_dept": "Không tồn tại", "to_dept": "QA", "from_pos": "Nhân viên", "to_pos": "Trưởng nhóm", "desc": "Lỗi", "expected": "fail" },
+  { "id": "TC12", "scenario": "Chức vụ không hợp lệ", "title": "Thăng chức", "from_dept": "Kỹ Thuật", "to_dept": "QA", "from_pos": "Sai chức vụ", "to_pos": "Trưởng nhóm", "desc": "Lỗi", "expected": "fail" },
+  { "id": "TC13", "scenario": "Không chọn chức vụ", "title": "Thăng chức", "from_dept": "Kỹ Thuật", "to_dept": "QA", "from_pos": "", "to_pos": "Trưởng nhóm", "desc": "Lỗi", "expected": "fail" },
+  { "id": "TC14", "scenario": "Tên mốc quá trình không hợp lệ", "title": "@#$", "from_dept": "Kỹ Thuật", "to_dept": "QA", "from_pos": "Nhân viên", "to_pos": "Trưởng nhóm", "desc": "Lỗi", "expected": "fail" },
+  { "id": "TC15", "scenario": "Không chọn nhân viên", "title": "", "from_dept": "Kỹ Thuật", "to_dept": "QA", "from_pos": "Nhân viên", "to_pos": "Trưởng nhóm", "desc": "Lỗi", "expected": "fail" }
+]

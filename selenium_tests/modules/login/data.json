@@ -1,0 +1,7 @@
+[
+  { "id": "TC01", "scenario": "Đăng nhập thành công", "username": "admin", "password": "123456", "expected": "success" },
+  { "id": "TC02", "scenario": "Mật khẩu không hợp lệ", "username": "admin", "password": "", "expected": "fail" },
+  { "id": "TC03", "scenario": "Mật khẩu vi phạm điều kiện nghiệp vụ", "username": "admin", "password": "sai", "expected": "fail" },
+  { "id": "TC04", "scenario": "Tên đăng nhập không hợp lệ", "username": "", "password": "123", "expected": "fail" },
+  { "id": "TC05", "scenario": "Tên đăng nhập không tồn tại", "username": "khongtontai", "password": "123", "expected": "fail" }
+]
